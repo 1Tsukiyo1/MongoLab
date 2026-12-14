@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MongoLab.Core/MongoLab.Core.csproj" />
+    <Project Path="src/MongoLab.Data/MongoLab.Data.csproj" />
+    <Project Path="src/MongoLab.Desktop/MongoLab.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+</Solution>
